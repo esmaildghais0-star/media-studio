@@ -1,0 +1,1 @@
+{"name":"media-studio","version":"1.0.0","dependencies":{"@capacitor/android":"^7","@capacitor/core":"^7","@capacitor/filesystem":"^7","lamejs":"1.2.1","@capacitor/app":"^7","@capgo/capacitor-screen-recorder":"^7"},"devDependencies":{"@capacitor/cli":"^7"}}
